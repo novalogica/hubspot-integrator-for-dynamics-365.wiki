@@ -5,16 +5,16 @@ Welcome to the HubSpot Integrator for Dynamics 365 documentation. This Wiki prov
 ## Documentation Sections
 
 ### Setup and Configuration
-- [Quick Start Guide](Quick-Start-Guide.md) - Step-by-step installation and initial setup
-- [Security Roles](Security-Roles.md) - Required permissions and role configuration
+- [Quick Start Guide](https://github.com/novalogica/hubspot-integrator-for-dynamics-365/wiki/Quick-Start-Guide) - Step-by-step installation and initial setup
+- [Security Roles](https://github.com/novalogica/hubspot-integrator-for-dynamics-365/wiki/Security-Roles) - Required permissions and role configuration
 
 ### Features and Functionality
-- [Import/Export Guide](Import-Export-Guide.md) - How to transfer configurations between environments
+- [Import/Export Guide](Import-Export-Guide) - How to transfer configurations between environments
 - [Performance Optimization](Performance-Optimization.md) - Best practices and optimization tips
 - [Troubleshooting Guide](Troubleshooting-Guide.md) - Common issues and their solutions
 
 ## Additional Resources
 
-- [Main Repository](../README.md)
+- [Main Repository](https://github.com/novalogica/hubspot-integrator-for-dynamics-365)
 - [Release Notes](https://github.com/novalogica/hubspot-integrator-for-dynamics-365/releases)
 - [Support Contact](mailto:support@novalogica.pt)
