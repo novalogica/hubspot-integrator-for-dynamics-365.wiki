@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 This guide will help you get started with the HubSpot Integrator for Dynamics 365.
 
 ## Installation Steps
